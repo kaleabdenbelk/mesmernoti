@@ -12,7 +12,7 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | #   | Feature                                          | Phase      | Status      |
 | --- | ------------------------------------------------ | ---------- | ----------- |
 | 1   | Stack & architecture                             | Foundation | in-progress |
-| 2   | Coding standards & tooling                       | Foundation | in-progress |
+| 2   | Coding standards & tooling                       | Foundation | done        |
 | 3   | Data model                                       | Foundation | in-progress |
 | 4   | Design system & UI foundation                    | Foundation | planned     |
 | 5   | Authentication and accounts                      | Slice 1    | planned     |
@@ -43,15 +43,15 @@ Decide the application stack (backend, frontend, database, storage, rich editor,
 - [ ] Verify it: `/check verify stack & architecture`
 - [ ] Test it: `/test stack & architecture`
 
-### 2. Coding standards & tooling · in-progress
+### 2. Coding standards & tooling · done
 
 code in biome.json, .husky, .lintstagedrc.json, .commitlintrc.json, .github/workflows/ci.yml
 Capture conventions, then install lint, format, and `pre-commit` enforcement from the real scaffolded project.
 **Done when:** root `AGENTS.md` reflects the real stack, and lint, format, and `pre-commit` run clean.
 
-- [ ] Capture conventions + tooling choices: `/audit`
+- [x] Capture conventions + tooling choices: `/audit`
 - [x] Install the tooling: `/develop tooling`
-- [ ] Check it runs clean: `/test`
+- [x] Check it runs clean: `/test`
 
 ### 3. Data model · in-progress
 

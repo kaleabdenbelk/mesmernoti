@@ -30,6 +30,7 @@ Single page workspace application built with Vite, React 19, TanStack Router, Ta
 pnpm --filter web dev          # Start Vite dev server
 pnpm --filter web build        # Build production SPA bundle
 pnpm --filter web check-types  # Generate route tree and run tsc
+pnpm --filter web lint         # Run Biome lint and format check
 pnpm --filter web test         # Run frontend Vitest suite
 ```
 

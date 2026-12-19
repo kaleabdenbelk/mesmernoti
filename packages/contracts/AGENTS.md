@@ -21,6 +21,7 @@ Shared Zod schemas, OpenAPI definitions, and pure domain rules shared between `a
 
 ```bash
 pnpm --filter @mesmernoti/contracts check-types     # Run tsc check
+pnpm --filter @mesmernoti/contracts lint            # Run Biome lint and format check
 pnpm --filter @mesmernoti/contracts openapi:verify  # Verify OpenAPI snapshot
 pnpm --filter @mesmernoti/contracts test            # Run contracts Vitest suite
 ```

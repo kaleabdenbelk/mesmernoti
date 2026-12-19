@@ -5,7 +5,7 @@
 - **Language & runtime**: TypeScript (strict ESM) on Node.js 24
 - **Workspace tooling**: Turborepo and pnpm workspaces (`apps/*`, `packages/*`)
 - **Architecture**: Vite + React 19 + TanStack Router (`apps/web`), Hono OpenAPI REST (`apps/api`), PostgreSQL 18 + Drizzle ORM `0.45.x` (`packages/db`), Better Auth (`packages/auth`), Zod (`packages/contracts`)
-- **Quality & CI**: Biome (to install in `/develop tooling`), Vitest, GitHub Actions CI
+- **Quality & CI**: Biome, Vitest, GitHub Actions CI
 
 ## Build approach
 
@@ -24,6 +24,8 @@ pnpm install        # Install workspace dependencies
 pnpm dev            # Start all workspace dev servers
 pnpm build          # Build all apps and packages
 pnpm check-types    # Typecheck all workspaces
+pnpm lint           # Lint and check formatting across all workspaces
+pnpm format         # Format and apply safe Biome fixes across the repo
 pnpm test           # Run Vitest across web, api, and contracts
 ```
 
@@ -37,7 +39,7 @@ Stored in `docs/specs/`. Format: `docs/specs/NNNN-title/index.md` (`docs/scope/s
 - Strict TypeScript (`strict: true`, `noUncheckedIndexedAccess: true`): forbid `any`, enforce exhaustive types, and use named exports only outside framework entrypoints.
 - Organize modules by feature inside apps and packages, follow consistent naming, and add TSDoc comments on shared contracts and public exports.
 - Validate all env vars at startup via `@mesmernoti/env`, return typed error envelopes with `request_id` on API failures, and keep UI accessible to WCAG AA.
-- Tooling choices for `/develop tooling`: Biome for lint and format, `pre-commit` hooks for lint, format, and typecheck, basic CI on push (lint, typecheck, test), and conventional commits.
+- Tooling and CI: Biome (`biome.json`) for lint and format, Husky hooks (`.husky/pre-commit` runs `lint-staged` and `pnpm check-types`; `.husky/commit-msg` enforces conventional commits via `.commitlintrc.json`), and GitHub Actions CI (`.github/workflows/ci.yml`) running lint, typecheck, test, and OpenAPI verification.
 
 ## Agent skills
 

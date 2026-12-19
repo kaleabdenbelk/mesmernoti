@@ -16,6 +16,13 @@ Typed environment variable validation for server and web apps using `@t3-oss/env
 | `src/web.ts` | Browser environment schema (`@mesmernoti/env/web`) |
 | `src/native.ts` | Scaffolded native environment module |
 
+## Commands
+
+```bash
+pnpm --filter @mesmernoti/env check-types  # Run tsc check
+pnpm --filter @mesmernoti/env lint         # Run Biome lint and format check
+```
+
 ## Conventions
 
 - Register every new environment variable here with an explicit Zod schema so missing or malformed keys fail fast at startup.

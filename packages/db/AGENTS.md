@@ -29,6 +29,7 @@ pnpm --filter @mesmernoti/db db:migrate    # Apply Drizzle migrations
 pnpm --filter @mesmernoti/db db:push       # Push schema directly during dev
 pnpm --filter @mesmernoti/db db:studio     # Open Drizzle Studio
 pnpm --filter @mesmernoti/db check-types  # Run tsc check
+pnpm --filter @mesmernoti/db lint         # Run Biome lint and format check
 ```
 
 ## Conventions

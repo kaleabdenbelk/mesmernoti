@@ -24,6 +24,7 @@ Standalone Node.js REST API built with Hono, `@hono/zod-openapi`, Better Auth, a
 pnpm --filter api dev          # Watch API server with tsx
 pnpm --filter api build        # Bundle API with tsdown
 pnpm --filter api check-types  # Run tsc build check
+pnpm --filter api lint         # Run Biome lint and format check
 pnpm --filter api test         # Run API Vitest suite
 ```
 

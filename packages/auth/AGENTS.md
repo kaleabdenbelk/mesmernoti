@@ -20,6 +20,7 @@ Better Auth configuration, session settings, and Drizzle adapter integration sha
 
 ```bash
 pnpm --filter @mesmernoti/auth check-types  # Run tsc check
+pnpm --filter @mesmernoti/auth lint         # Run Biome lint and format check
 ```
 
 ## Conventions
