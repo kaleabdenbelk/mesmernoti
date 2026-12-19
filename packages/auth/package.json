@@ -12,7 +12,8 @@
     }
   },
   "scripts": {
-    "check-types": "tsc --noEmit"
+    "check-types": "tsc --noEmit",
+    "lint": "biome check ."
   },
   "dependencies": {
     "@better-auth/core": "1.6.22",

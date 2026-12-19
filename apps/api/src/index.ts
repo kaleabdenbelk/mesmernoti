@@ -1,13 +1,13 @@
+import { serve } from "@hono/node-server";
 import { createRoute, OpenAPIHono } from "@hono/zod-openapi";
+import { auth } from "@mesmernoti/auth";
 import {
   createOpenApiDocument,
   HealthResponseSchema,
   PrivateDataResponseSchema,
   UnauthorizedResponseSchema,
 } from "@mesmernoti/contracts";
-import { auth } from "@mesmernoti/auth";
 import { env } from "@mesmernoti/env/server";
-import { serve } from "@hono/node-server";
 import { apiReference } from "@scalar/hono-api-reference";
 import { Hono } from "hono";
 import { cors } from "hono/cors";

@@ -5,6 +5,7 @@
   "scripts": {
     "build": "tsdown",
     "check-types": "tsc -b",
+    "lint": "biome check .",
     "test": "vitest run --passWithNoTests",
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.mjs"
