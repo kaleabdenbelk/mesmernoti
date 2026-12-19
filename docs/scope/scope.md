@@ -15,7 +15,7 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | 2   | Coding standards & tooling                       | Foundation | done        |
 | 3   | Data model                                       | Foundation | in-progress |
 | 4   | Design system & UI foundation                    | Foundation | planned     |
-| 5   | Authentication and accounts                      | Slice 1    | planned     |
+| 5   | Authentication and accounts                      | Slice 1    | in-progress |
 | 6   | Core workspace and page loop                     | Slice 1    | planned     |
 | 7   | Error monitoring and structured logging          | Slice 2    | planned     |
 | 8   | Page and section hierarchy                       | Slice 2    | planned     |
@@ -77,12 +77,23 @@ Neutral Notion inspired visual language, typography, spacing, WCAG AA focus and 
 
 ## Slice 1: Core workspace loop
 
-### 5. Authentication and accounts · needs a decision · GA
+### 5. Authentication and accounts · in-progress · GA
 
+spec [0003](../specs/0003-authentication-and-accounts.md)
 Email sign up, sign in, sign out, and session handling so every workspace and operation belongs to an authenticated owner.
 **Done when:** a user can register, sign in, keep a valid session across reloads, and every API operation rejects unauthenticated or non owner requests.
 
-- [ ] Design it (spec): `/architect authentication and accounts`
+- [x] Design it (spec): `/architect authentication and accounts`
+- [ ] Build it: `/develop authentication and accounts`
+  - [ ] Auth schema indexes and migration: add `user_email_lower_uidx`, `account_provider_account_uidx`, and `rateLimit` (`rate_limit`) in `packages/db` (AC-1)
+  - [ ] Better Auth and env hardening: add `AUTH_RATE_LIMIT_ENABLED`, `TRUSTED_PROXY_CIDRS`, `createAuth()`, `disabledPaths`, `customRules`, proxy trust, and PII redacting logger (AC-2, AC-3, AC-4, AC-6)
+  - [ ] OpenAPI contracts and default deny API guards: update `MeResponseSchema` and `cookieAuth`, regenerate `openapi.json`, add Hono pre handler, sign out guard, PII safe logging, and `requireAuth` with cookie refresh forwarding (AC-2, AC-3, AC-4, AC-5, AC-6)
+  - [ ] Web query client, route guards, and WCAG AA forms: wire TanStack Query, `401` cache clear and redirect handling, strict open redirect guard, and accessible login/signup/menu flows (AC-2, AC-3, AC-4, AC-7, AC-8)
+  - [ ] CI Postgres and auth test suite: add Postgres 18 CI service, Vitest configs, and integration plus accessibility tests across all auth flows (AC-1 to AC-8)
+- [ ] Verify it: `/check verify authentication and accounts`
+- [ ] Test it: `/test authentication and accounts`
+- [ ] Review it (fresh model): `/check review authentication and accounts`
+- [ ] Document it: `/document authentication and accounts`
 
 ### 6. Core workspace and page loop · needs a decision
 
