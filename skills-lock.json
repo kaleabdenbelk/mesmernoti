@@ -1,0 +1,103 @@
+{
+  "skills": {
+    "better-fullstack": {
+      "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+      "computedHash": "58188df50d4affcb70b5cf2a6fbded42e148f49d44617a2cd8bd21e6d9e16c6c",
+      "skillPath": ".agents/skills/better-fullstack/SKILL.md",
+      "source": "Marve10s/Better-Fullstack",
+      "sourceType": "github"
+    },
+    "cloudflare": {
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "computedHash": "1e54d54781758d966774f5f81df52a614fe2bd4fd6e8880aa5e5c493fc9b22e2",
+      "skillPath": "skills/cloudflare/SKILL.md",
+      "source": "cloudflare/skills",
+      "sourceType": "github"
+    },
+    "drizzle-best-practices": {
+      "commit": "c1bc07273a843190f5f9ce6e12b957864d93ee8f",
+      "computedHash": "e96758bfe77fcca36406150e0217554959dc95245438de1f7fa570c0692a9a74",
+      "skillPath": "SKILL.md",
+      "source": "honra-io/drizzle-best-practices",
+      "sourceType": "github"
+    },
+    "hono": {
+      "commit": "e54ce51f6effaeb574ebd2629e89e086e14a2db3",
+      "computedHash": "b9aa6ed86fce02216f2f43c4b5c651ba0055f0785a568d84fc446721fc832172",
+      "skillPath": "skills/hono/SKILL.md",
+      "source": "honojs/skills",
+      "sourceType": "github"
+    },
+    "hono-jsx": {
+      "commit": "e54ce51f6effaeb574ebd2629e89e086e14a2db3",
+      "computedHash": "1654a017075171f1c22809bd897bfe2eb698129ec67664511825448c3d897d27",
+      "skillPath": "skills/hono-jsx/SKILL.md",
+      "source": "honojs/skills",
+      "sourceType": "github"
+    },
+    "hono-void": {
+      "commit": "e54ce51f6effaeb574ebd2629e89e086e14a2db3",
+      "computedHash": "c3204abed1d0a65d245080431f683650171e685f2b81ab86522547d1691aa4ea",
+      "skillPath": "skills/hono-void/SKILL.md",
+      "source": "honojs/skills",
+      "sourceType": "github"
+    },
+    "posthog-instrumentation": {
+      "commit": "4122119322584efc7a3e483b9c1cc2e4903ebeec",
+      "computedHash": "b5cd0a9913c6cb0ddfe0a954fa1b1061dd81dd7d44fedb53db46ba8b14437368",
+      "skillPath": "skills/posthog-instrumentation/SKILL.md",
+      "source": "PostHog/posthog-for-claude",
+      "sourceType": "github"
+    },
+    "sentry-sdk-setup": {
+      "commit": "34684358d38b68ba8968b084a677429f3ba385a8",
+      "computedHash": "8f8e683976b5a99efaf9c0b11715013319e2ef2b9694ae5d6c517ae2ceedbc41",
+      "skillPath": "skills-legacy/sentry-sdk-setup/SKILL.md",
+      "source": "getsentry/sentry-for-ai",
+      "sourceType": "github"
+    },
+    "tailwindcss": {
+      "commit": "ffa1f904012f48f5bdf34ebb692daa09c778d47f",
+      "computedHash": "a7ad5b9be2a266f7f7c972bdc1d167c82088b1e11b64127ebe3037f0597d25c3",
+      "skillPath": "skills/tailwindcss/SKILL.md",
+      "source": "hairyf/skills",
+      "sourceType": "github"
+    },
+    "tanstack-query": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "b27696896a18acff7cb9099d753effb74bdf4b4339881f941fea4cca56abb1fa",
+      "skillPath": "plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-router": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "0dc04f63713e7f4eb62add3aa2188abc5c5e2652b246e3e839197fa27a196dbb",
+      "skillPath": "plugins/tanstack-router/skills/tanstack-router/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tiptap": {
+      "commit": "8bcdaa33a636bdbca0793d94ae60f6b8af589342",
+      "computedHash": "75e80435dd1ff884dc0c7d20f06d593da95b10f836638631e7dc77b926905da3",
+      "skillPath": ".agents/skills/tiptap/SKILL.md",
+      "source": "ueberdosis/tiptap",
+      "sourceType": "github"
+    },
+    "vitest": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "computedHash": "bd95e41d66d76da9008893c9bc48c30f0a68f352cd2b00017767f5e4c129501d",
+      "skillPath": "skills/vitest/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
+    },
+    "zod": {
+      "commit": "cf93c57cac89d6fc3e4194686000411567f5caf3",
+      "computedHash": "0dda8a9c32affa99f4981924798d7399f0f5bd3ecc37910cfc4b05f260f442cd",
+      "skillPath": "skills/.curated/zod/SKILL.md",
+      "source": "pproenca/dot-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

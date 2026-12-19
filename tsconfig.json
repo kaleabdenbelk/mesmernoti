@@ -1,0 +1,3 @@
+{
+  "extends": "@mesmernoti/config/tsconfig.base.json"
+}

@@ -1,0 +1,18 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  esbuild: true
+catalog:
+  dotenv: ^17.4.2
+  zod: ^4.6.5
+  typescript: ^6.0.3
+  "@types/node": ^26.6.4
+  hono: ^4.12.27
+  better-auth: 1.6.22
+  vitest: 4.1.8
+  "@vitest/ui": 4.1.8
+  "@vitest/coverage-v8": 4.1.8
+  jsdom: ^29.1.1
+overrides:
+  kysely: 0.28.17
